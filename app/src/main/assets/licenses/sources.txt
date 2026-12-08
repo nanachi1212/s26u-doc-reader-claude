@@ -1,0 +1,4 @@
+jchmlib（Apache-2.0）https://github.com/chimenchen/jchmlib
+  commit 24c3bb37ac396c843c4454b9dd63cfe44aaa9123；ChmFile.java 增加 close()；ChmUnitInfo.java 保留非 UTF-8 檔名的原始位元組（latin1 欄位）。授權全文見 jchmlib-LICENSE.txt。
+AndroidX PDF（Apache-2.0）https://developer.android.com/jetpack/androidx/releases/pdf
+commonmark-java（BSD-2-Clause）https://github.com/commonmark/commonmark-java
